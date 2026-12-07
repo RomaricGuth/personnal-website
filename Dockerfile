@@ -3,7 +3,7 @@
 # Adapted to bundle Playwright's Chromium for the /api/cv-pdf route.
 
 # Pin to the Playwright version in package.json so the bundled browser matches.
-FROM mcr.microsoft.com/playwright:v1.60.0-noble AS base
+FROM mcr.microsoft.com/playwright:v1.65.2-noble AS base
 
 # Install dependencies only when needed
 FROM base AS deps
